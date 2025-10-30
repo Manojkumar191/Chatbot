@@ -1,0 +1,15 @@
+# Chatbot Theme Configuration
+# Change this file to set your competition theme
+
+# Available themes:
+# - healthcare
+# - education  
+# - technology
+# - environment
+# - finance
+
+# Set your competition theme here:
+THEME = healthcare
+
+# You can also create a custom theme by editing theme_filter.py
+# and adding your theme to the THEME_CONFIGS dictionary

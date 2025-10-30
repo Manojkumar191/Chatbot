@@ -1,0 +1,122 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    🏆 COMPETITION DAY QUICK REFERENCE 🏆                     ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ⚡ CHANGE THEME (10 SECONDS)                                                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  METHOD 1: Double-click → CHANGE_THEME.bat                                  │
+│                                                                              │
+│  METHOD 2: Edit File                                                        │
+│    1. Open: backend/app/theme_filter.py                                     │
+│    2. Line 239: CURRENT_THEME = "your_theme"                                │
+│    3. Save (Ctrl+S)                                                         │
+│    4. ✅ Done!                                                               │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 START CHATBOT                                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  METHOD 1: Double-click → start.bat                                         │
+│                                                                              │
+│  METHOD 2: Command Line                                                     │
+│    cd backend                                                               │
+│    python -m uvicorn app.main:app --reload                                  │
+│                                                                              │
+│  Browser: http://localhost:8000                                             │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🎨 AVAILABLE THEMES                                                         │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  healthcare          → Healthcare and Medical Information                   │
+│  education           → Education and Learning                               │
+│  technology          → Technology and Programming                           │
+│  environment         → Environment and Sustainability                       │
+│  finance             → Finance and Investment                               │
+│  sustainable_living  → Sustainable Living                                   │
+│  sports              → Sports and Athletics (CURRENT)                       │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🔑 API KEYS (Required)                                                      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  File: backend/.env                                                         │
+│                                                                              │
+│  GROQ_API_KEY=your_groq_key        (Get: console.groq.com)                  │
+│  TAVILY_API_KEY=your_tavily_key    (Get: tavily.com)                        │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🎯 FEATURES TO DEMO                                                         │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  ✅ Theme-Based Chat       → Ask theme-related questions                    │
+│  ✅ Web Search (🔍)        → Click search button for real-time info         │
+│  ✅ Image Generation (🎨)  → Generate themed images                         │
+│  ✅ File Upload (📎)       → Upload PDF/DOCX/Images                         │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📁 KEY FILES                                                                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  backend/app/theme_filter.py (line 239)  → ⭐ CHANGE THEME HERE             │
+│  backend/.env                            → API keys                         │
+│  CHANGE_THEME.bat                        → Quick theme switcher             │
+│  QUICK_THEME_SETUP.md                    → Detailed guide                   │
+│  start.bat                               → Start server                     │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🆘 TROUBLESHOOTING                                                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  Problem: Server won't start                                                │
+│  Solution: cd backend; pip install -r requirements.txt                      │
+│                                                                              │
+│  Problem: Theme not changing                                                │
+│  Solution: Save file (Ctrl+S), check terminal for reload, refresh browser   │
+│                                                                              │
+│  Problem: Search not working                                                │
+│  Solution: Check TAVILY_API_KEY in .env, restart server                     │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ⏱️ COMPETITION TIMELINE                                                    │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  BEFORE EVENT:                                                              │
+│    □ Test all features                                                      │
+│    □ Have API keys ready in .env                                            │
+│    □ Bookmark theme_filter.py line 239                                      │
+│    □ Keep CHANGE_THEME.bat visible                                          │
+│                                                                              │
+│  WHEN THEME ANNOUNCED:                                                      │
+│    □ Run CHANGE_THEME.bat (or edit line 239)                                │
+│    □ Select/enter your theme                                                │
+│    □ Test with one theme question                                           │
+│    □ ✅ Ready to compete!                                                   │
+│                                                                              │
+│  DURING DEMO:                                                               │
+│    1. Show basic chat (theme filtering)                                     │
+│    2. Show web search (real-time info)                                      │
+│    3. Show image generation (visual)                                        │
+│    4. Show file upload (advanced)                                           │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         🎉 YOU'RE READY TO WIN! 🏆                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
